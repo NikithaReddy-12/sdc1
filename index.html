@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101310">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="SDC is a campus technical club for students who want to learn, experiment and build together.">
+<title>SDC — Build what’s next</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="SDC — Build what’s next">
+<meta property="og:description" content="A campus technical club for students who want to learn, experiment and build together.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101310'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='%23c5fa4a' font-family='sans-serif'%3E✳%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="header" id="top">
+  <a class="brand" href="#top" aria-label="SDC home"><span class="mark" aria-hidden="true">✳</span> SDC<span class="dot">.</span></a>
+  <button class="menu" aria-expanded="false" aria-controls="nav" hidden>Menu</button>
+  <nav id="nav" aria-label="Main navigation"><a href="#about">About</a><a href="#events">Events</a><a href="#crew">Team</a><a href="#gallery">Gallery</a></nav>
+  <a class="pill small" href="#join">Join SDC</a>
+</header>
+<main id="main">
+<div class="flight"><section class="hero" aria-labelledby="headline">
+  <canvas aria-hidden="true"></canvas>
+  <div class="hero-inner wrap">
+    <p class="eyebrow"><span></span> STUDENT TECHNICAL CLUB</p>
+    <h1 id="headline"><span>Build what’s</span><br><em>next.</em></h1>
+    <p class="intro">A campus club for curious minds. Learn a new skill, find your crew, and bring your ideas to life.</p>
+    <div class="actions"><a class="pill primary" href="#events">Explore events</a><a class="pill" href="#join">Join the club</a></div>
+  </div>
+  <div class="hero-foot wrap"><a href="#about" class="eyebrow"><span class="scroll-dot"></span> EXPLORE SDC</a><button id="motion" class="text-button" hidden>Pause animation</button></div>
+</section></div>
+<section class="about wrap section reveal" id="about">
+  <p class="eyebrow">ABOUT SDC</p>
+  <div><h2>Make ideas <em>real.</em></h2><p class="intro">SDC brings students together to learn by doing. Prototype with a team at a hackathon, try a new tool in a workshop, or bring your questions to a seminar.</p></div>
+</section>
+<section class="journey" aria-labelledby="journey-title">
+  <div class="journey-stage">
+    <canvas class="morph" aria-hidden="true"></canvas><div class="journey-art" aria-hidden="true"><i></i><i></i><i></i><i></i><b>✳</b></div>
+    <div class="wrap journey-content">
+      <p class="eyebrow">THE SDC EXPERIENCE</p>
+      <h2 id="journey-title" class="sr">Learn, build and share</h2>
+      <ol class="journey-steps">
+        <li><h3>Learn.</h3><p>Try a tool you’ve never used. Ask the question you came with.</p></li>
+        <li><h3>Build.</h3><p>Find teammates and turn a rough idea into a working prototype.</p></li>
+        <li><h3>Share.</h3><p>Show what you made and hear how other students approached the same problem.</p></li>
+      </ol>
+      <div class="journey-progress" aria-hidden="true"><span></span></div>
+    </div>
+  </div>
+</section>
+<section class="section event-section" id="events">
+  <div class="wrap reveal">
+    <p class="eyebrow">EVENTS</p><h2>Find your <em>next build.</em></h2>
+    <p class="intro">Sample events. Dates, venues and registration details are placeholders.</p>
+    <div class="filters" role="group" aria-label="Filter events" hidden>
+      <button aria-pressed="true" data-filter="all">All events</button><button aria-pressed="false" data-filter="hackathon">Hackathons</button><button aria-pressed="false" data-filter="workshop">Workshops</button><button aria-pressed="false" data-filter="seminar">Seminars</button>
+    </div>
+    <p class="sr" id="filter-status" aria-live="polite"></p>
+    <div class="cards">
+      <article data-type="hackathon"><div class="tile hack" aria-hidden="true">&lt;/&gt;</div><div class="card-body"><p class="eyebrow">HACKATHON · SAMPLE</p><h3>Campus Build Sprint</h3><p>Team up and prototype something that makes campus life better.</p><details><summary>Event details</summary><p>Bring a laptop and an idea, or find a team at kickoff. Date, venue and registration to be announced.</p></details></div></article>
+      <article data-type="workshop"><div class="tile workshop" aria-hidden="true">⌘</div><div class="card-body"><p class="eyebrow">WORKSHOP · SAMPLE</p><h3>From Idea to Interface</h3><p>Turn a rough sketch into a clickable interface in a hands-on session.</p><details><summary>Event details</summary><p>Beginner-friendly. Bring a laptop and a product idea to sketch. Date, venue and registration to be announced.</p></details></div></article>
+      <article data-type="seminar"><div class="tile seminar" aria-hidden="true">◉</div><div class="card-body"><p class="eyebrow">SEMINAR · SAMPLE</p><h3>How Great Systems Scale</h3><p>Explore what changes when software goes from a few users to thousands.</p><details><summary>Event details</summary><p>A discussion of scaling trade-offs followed by audience Q&A. Speaker, date, venue and registration to be announced.</p></details></div></article>
+    </div>
+  </div>
+</section>
+<section class="section crew-section" id="crew" aria-labelledby="crew-title">
+  <div class="wrap reveal crew-head">
+    <div><p class="eyebrow">CURRENT CREW</p><h2 id="crew-title">The people <em>building it.</em></h2>
+    <p class="intro">Ten people, one club. Meet the crew as their cards glide through.</p></div>
+    <div class="crew-meter"><span class="crew-count" aria-live="polite">01 / 10</span><span class="crew-bar" aria-hidden="true"><i></i></span><div class="crew-controls"><button class="crew-prev" type="button" aria-label="Previous crew member">←</button><button class="crew-next" type="button" aria-label="Next crew member">→</button></div></div>
+  </div>
+  <div class="crew-carousel" aria-label="Current crew carousel"><ul class="crew-grid" aria-label="Current crew members">
+      <li class="member" style="--i:0"><figure><div class="member-photo poster hack"><span class="num" aria-hidden="true">01</span><img src="assets/crew/01.jpg" alt="Member name" width="300" height="400" loading="lazy" draggable="false" data-fallback></div><figcaption><b>Member name</b><span>Club Lead</span></figcaption></figure></li>
+
+      <li class="member" style="--i:1"><figure><div class="member-photo poster workshop"><span class="num" aria-hidden="true">02</span><img src="assets/crew/02.jpg" alt="Member name" width="300" height="400" loading="lazy" draggable="false" data-fallback></div><figcaption><b>Member name</b><span>Technical Lead</span></figcaption></figure></li>
+
+      <li class="member" style="--i:2"><figure><div class="member-photo poster seminar"><span class="num" aria-hidden="true">03</span><img src="assets/crew/03.jpg" alt="Member name" width="300" height="400" loading="lazy" draggable="false" data-fallback></div><figcaption><b>Member name</b><span>Events Lead</span></figcaption></figure></li>
+
+      <li class="member" style="--i:3"><figure><div class="member-photo poster hack"><span class="num" aria-hidden="true">04</span><img src="assets/crew/04.jpg" alt="Member name" width="300" height="400" loading="lazy" draggable="false" data-fallback></div><figcaption><b>Member name</b><span>Core member</span></figcaption></figure></li>
+
+      <li class="member" style="--i:4"><figure><div class="member-photo poster workshop"><span class="num" aria-hidden="true">05</span><img src="assets/crew/05.jpg" alt="Member name" width="300" height="400" loading="lazy" draggable="false" data-fallback></div><figcaption><b>Member name</b><span>Core member</span></figcaption></figure></li>
+
+      <li class="member" style="--i:5"><figure><div class="member-photo poster seminar"><span class="num" aria-hidden="true">06</span><img src="assets/crew/06.jpg" alt="Member name" width="300" height="400" loading="lazy" draggable="false" data-fallback></div><figcaption><b>Member name</b><span>Core member</span></figcaption></figure></li>
+
+      <li class="member" style="--i:6"><figure><div class="member-photo poster hack"><span class="num" aria-hidden="true">07</span><img src="assets/crew/07.jpg" alt="Member name" width="300" height="400" loading="lazy" draggable="false" data-fallback></div><figcaption><b>Member name</b><span>Core member</span></figcaption></figure></li>
+
+      <li class="member" style="--i:7"><figure><div class="member-photo poster workshop"><span class="num" aria-hidden="true">08</span><img src="assets/crew/08.jpg" alt="Member name" width="300" height="400" loading="lazy" draggable="false" data-fallback></div><figcaption><b>Member name</b><span>Core member</span></figcaption></figure></li>
+
+      <li class="member" style="--i:8"><figure><div class="member-photo poster seminar"><span class="num" aria-hidden="true">09</span><img src="assets/crew/09.jpg" alt="Member name" width="300" height="400" loading="lazy" draggable="false" data-fallback></div><figcaption><b>Member name</b><span>Core member</span></figcaption></figure></li>
+
+      <li class="member" style="--i:9"><figure><div class="member-photo poster hack"><span class="num" aria-hidden="true">10</span><img src="assets/crew/10.jpg" alt="Member name" width="300" height="400" loading="lazy" draggable="false" data-fallback></div><figcaption><b>Member name</b><span>Core member</span></figcaption></figure></li>
+
+  </ul></div>
+</section>
+<section class="section legacy-section" id="legacy" aria-labelledby="legacy-title">
+  <div class="wrap">
+    <div class="reveal"><p class="eyebrow">PREVIOUS TEAM</p><h2 id="legacy-title">Built on <em>their shoulders.</em></h2>
+    <p class="intro">The previous crew set the standard. Here is the team that came before.</p></div>
+    <figure class="legacy-photo">
+      <div class="legacy-frame"><div class="photo-ph" aria-hidden="true"><span>Previous team photo</span><small>Add assets/previous-team.jpg</small></div><img src="assets/previous-team.jpg" alt="Group photo of the previous SDC team" width="1600" height="900" loading="lazy" data-fallback></div>
+      <figcaption><span>Previous team</span><span>Batch · Year</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="section gallery-section" id="gallery">
+  <div class="wrap reveal">
+    <p class="eyebrow">GALLERY</p><h2>Life <em>at SDC.</em></h2><p class="intro">Illustrated placeholders for future club photos.</p>
+    <div class="gallery">
+      <button data-gallery="0"><span class="poster hack" aria-hidden="true">&lt;/&gt;</span><span>Hackathon floor</span></button>
+      <button data-gallery="1"><span class="poster workshop" aria-hidden="true">⌘</span><span>Workshop lab</span></button>
+      <button data-gallery="2"><span class="poster seminar" aria-hidden="true">◉</span><span>Seminar stage</span></button>
+    </div>
+  </div>
+</section>
+<section class="section wrap reveal" id="join">
+  <div class="join">
+    <p class="eyebrow">JOIN SDC</p><h2>Bring your <em>curiosity.</em></h2>
+    <p class="intro">Explore the kinds of events you could take part in. Official membership details and the application link are pending.</p>
+    <button id="join-button" class="pill primary" hidden>Try the interest form</button>
+    <p id="join-status" role="status"></p>
+  </div>
+</section>
+</main>
+<footer class="wrap"><a class="brand" href="#top"><span class="mark" aria-hidden="true">✳</span> SDC<span class="dot">.</span></a><p>Student technical club · College name pending</p><a href="#top">Back to top</a></footer>
+<dialog id="lightbox" aria-labelledby="gallery-title">
+  <div class="dialog-head"><h3 id="gallery-title"></h3><form method="dialog"><button aria-label="Close gallery">Close</button></form></div>
+  <div id="gallery-art" class="poster" aria-hidden="true"></div><p id="gallery-caption"></p>
+  <div class="dialog-controls"><button id="previous">Previous</button><button id="next">Next</button></div>
+</dialog>
+<dialog id="interest" aria-labelledby="interest-title">
+  <div class="dialog-head"><h3 id="interest-title">What interests you?</h3><form method="dialog"><button aria-label="Close interest form">Close</button></form></div>
+  <p>This demo saves a preference in this browser only. Official applications are pending.</p>
+  <form id="preference-form"><label for="preference">I’m interested in</label><select id="preference" required><option value="">Select an activity</option><option>Hackathons</option><option>Workshops</option><option>Seminars</option><option>Volunteering</option></select><button class="pill primary" type="submit">Save preference</button><p id="form-error" role="alert"></p></form>
+</dialog>
+</body>
+</html>
+
